@@ -1,0 +1,296 @@
+{
+  "site": {
+    "name": "PROJECT ENIGMA",
+    "tagline": "The Silent Breaker",
+    "description": "Sessizliği bozan, dillerin sınırını ortadan kaldıran VR dil simülasyonu. Unreal Engine 5 × Offline AI.",
+    "badge": "VR Language Simulation — Beta 0.1",
+    "copyright": "© 2026 Project ENIGMA — The Silent Breaker. Tüm hakları saklıdır."
+  },
+
+  "hero": {
+    "title": "ENIGMA:",
+    "subtitle": "Konuş, Keşfet\nve Dünyayı Çöz.",
+    "description": "İngilizceyi bir ders olmaktan çıkardık, yaşayan bir simülasyona dönüştürdük. Unreal Engine 5 ve yapay zekanın gücüyle sesiniz artık bir dünya inşa ediyor.",
+    "cta_primary": "Deneyimi Keşfet",
+    "cta_secondary": "Seviyeni Test Et",
+    "stats": [
+      { "value": 12, "suffix": "+", "label": "Senaryo" },
+      { "value": 4,  "suffix": "",  "label": "VR Cihazı" },
+      { "value": 100,"suffix": "%", "label": "Offline AI" },
+      { "value": 0,  "suffix": "₺", "label": "Beta Erişim", "static": true }
+    ],
+    "floatingWords": [
+      { "text": "Hello, World!", "type": "c", "style": "top:12%;left:4%", "dur": "5s", "delay": "0s" },
+      { "text": "¿Cómo estás?",  "type": "p", "style": "top:22%;right:6%","dur": "6.5s","delay": ".5s" },
+      { "text": "こんにちは",     "type": "g", "style": "bottom:30%;left:0%","dur":"7s","delay":"1s" },
+      { "text": "Bonjour!",       "type": "c", "style": "bottom:18%;right:4%","dur":"5.5s","delay":"1.5s"},
+      { "text": "Hallo!",         "type": "", "style": "top:48%;left:-4%","dur":"8s","delay":".8s"},
+      { "text": "Ciao!",          "type": "p", "style": "top:65%;right:2%","dur":"6s","delay":"2s"}
+    ]
+  },
+
+  "statsStrip": [
+    { "value": 3,  "suffix": "+", "label": "Şehir Simülasyonu" },
+    { "value": 8,  "suffix": "k", "label": "Kelime Havuzu" },
+    { "value": 4,  "suffix": "",  "label": "Takım Üyesi" },
+    { "value": 1,  "suffix": "",  "label": "AI Motor" }
+  ],
+
+  "about": {
+    "sectionLabel": "Biz Kimiz",
+    "title": "Hayalleri Kodla Birleştiren 4 Lise Öğrencisi",
+    "paragraphs": [
+      "Biz, İngilizce öğrenmeyi daha hızlı, rahat ve kalıcı hale getirmek için bir araya gelmiş <strong>4 kişilik bir lise grubuyuz.</strong> Sınırları sadece kodlarla değil, hayallerimizle zorluyoruz.",
+      "Bir öğretmen değil, bir <strong>simülasyon</strong> inşa ettik. Çünkü en iyi öğrenme, yaşandığında gerçekleşir. Okuldan sonra geçirilen saatler, bugün Unreal Engine ve yapay zeka motoruna dönüştü.",
+      "Project ENIGMA, bir proje değil — <strong>bir manifestodur.</strong>"
+    ],
+    "team": [
+      { "emoji": "👨‍💻", "role": "Lead Developer",    "name": "UE5 Architect" },
+      { "emoji": "🧠",   "role": "AI Engineer",       "name": "ML Pipeline" },
+      { "emoji": "🎨",   "role": "Creative Director", "name": "World Designer" },
+      { "emoji": "📡",   "role": "Systems Architect", "name": "Backend Core" }
+    ]
+  },
+
+  "mission": {
+    "sectionLabel": "Neden Varız",
+    "title": "Misyon & Hedef",
+    "cards": [
+      {
+        "num": "01 / MİSYON",
+        "icon": "⚡",
+        "title": "Sessizliği Bozmak",
+        "text": "Dilin sınırlarını ortadan kaldırmak. <strong>Unreal Engine 5</strong> ve Yapay Zeka gücüyle, sesinizin dünyayı şekillendirdiği dijital bir evren inşa ediyoruz."
+      },
+      {
+        "num": "02 / HEDEF",
+        "icon": "🌍",
+        "title": "Sınır Yok",
+        "text": "Yurt dışına gitme zorunluluğunu ortadan kaldırıyoruz. Herkesin kendi odasında, <strong>dünyanın herhangi bir yerindeymiş gibi</strong> doğal ve akıcı konuşmasını sağlamak."
+      }
+    ]
+  },
+
+  "scenarios": [
+    {
+      "id": "s0",
+      "tabLabel": "☕ Londra",
+      "city": "📍 London, UK",
+      "difficulty": "BEGINNER",
+      "diffClass": "db",
+      "scene": "☕",
+      "title": "Shoreditch Café",
+      "titleAccent": "ac",
+      "description": "Barista ile sipariş verirken British aksanı, günlük konuşma kalıplarını ve sosyal etiği öğren. AI barista sana sabırsızlanıyor!",
+      "meta": [
+        { "label": "Süre",   "value": "10–15 dk" },
+        { "label": "Kelime", "value": "~80 yeni" },
+        { "label": "Aksan",  "value": "British EN" },
+        { "label": "Kültür", "value": "Nezaket" }
+      ],
+      "tags": ["SOSYAL","GÜNDELİK","BRITISH-EN","AI NPC"]
+    },
+    {
+      "id": "s1",
+      "tabLabel": "🏢 New York",
+      "city": "📍 New York, USA",
+      "difficulty": "ADVANCED",
+      "diffClass": "da",
+      "scene": "🏢",
+      "title": "Corporate Interview",
+      "titleAccent": "ap",
+      "description": "Manhattan'da bir iş görüşmesi simülasyonu. Profesyonel dil, özgüven inşası ve iş İngilizcesi terminolojisi. HR yapay zekası zor sorular soruyor!",
+      "meta": [
+        { "label": "Süre",   "value": "20–30 dk" },
+        { "label": "Kelime", "value": "~150 yeni" },
+        { "label": "Aksan",  "value": "US EN" },
+        { "label": "Kültür", "value": "İş Dünyası" }
+      ],
+      "tags": ["İŞ İNGİLİZCESİ","PROFESYONEL","US-EN","HR AI"]
+    },
+    {
+      "id": "s2",
+      "tabLabel": "🎨 Berlin",
+      "city": "📍 Berlin, Germany",
+      "difficulty": "INTERMEDIATE",
+      "diffClass": "di",
+      "scene": "🎨",
+      "title": "Street Art District",
+      "titleAccent": "ag",
+      "description": "Kreuzberg'de sokak sanatçısıyla sohbet. Kültürel farklar, sanat terminolojisi ve informal konuşma yapısı. Sadece dil değil, bir kültür deneyimi.",
+      "meta": [
+        { "label": "Süre",   "value": "12–18 dk" },
+        { "label": "Kelime", "value": "~100 yeni" },
+        { "label": "Aksan",  "value": "Euro EN" },
+        { "label": "Kültür", "value": "Sanat" }
+      ],
+      "tags": ["KÜLTÜREL","INFORMAL","SANAT","EURO-EN"]
+    },
+    {
+      "id": "s3",
+      "tabLabel": "🚕 Tokyo",
+      "city": "📍 Tokyo, Japan",
+      "difficulty": "INTERMEDIATE",
+      "diffClass": "di",
+      "scene": "🚕",
+      "title": "Tokyo Taksi",
+      "titleAccent": "av",
+      "description": "Gece yarısı Tokyo'da bir takside sürücüyle konuşuyorsun. Yön tarifi, şehir kültürü ve karışık aksanlar. Gerçek hayat her zaman net değildir!",
+      "meta": [
+        { "label": "Süre",   "value": "8–12 dk" },
+        { "label": "Kelime", "value": "~70 yeni" },
+        { "label": "Aksan",  "value": "Asian EN" },
+        { "label": "Kültür", "value": "Japonya" }
+      ],
+      "tags": ["YÖN","KÜLTÜREL","GECEHAYATİ","ASIAN-EN"]
+    },
+    {
+      "id": "s4",
+      "tabLabel": "🏖️ Sydney",
+      "city": "📍 Sydney, Australia",
+      "difficulty": "BEGINNER",
+      "diffClass": "db",
+      "scene": "🏖️",
+      "title": "Bondi Beach",
+      "titleAccent": "ac",
+      "description": "Sydney plajında sörf yapan biriyle tanışıyorsun. Avustralya slengi, gevşek konuşma ritmi ve sahil kültürü. Dil öğrenmenin en eğlenceli hali!",
+      "meta": [
+        { "label": "Süre",   "value": "10–14 dk" },
+        { "label": "Kelime", "value": "~90 yeni" },
+        { "label": "Aksan",  "value": "Aussie EN" },
+        { "label": "Kültür", "value": "Avustralya" }
+      ],
+      "tags": ["SLANG","RAHAT","AUSSIE-EN","SOSYAL"]
+    }
+  ],
+
+  "quiz": {
+    "sectionLabel": "Ücretsiz Test",
+    "title": "İngilizce Seviyeni Keşfet",
+    "subtitle": "5 soruluk hızlı test ile sana en uygun ENIGMA senaryosunu buluyoruz.",
+    "levels": [
+      ["A1–A2", "Başlangıç seviyesindesin. London Café senaryosuyla başla!"],
+      ["A2–B1", "Temel seviyeyi geçiyorsun. Berlin Street Art tam sana göre."],
+      ["B1–B2", "Orta seviyedesin. Tokyo & Sydney senaryoları ideal."],
+      ["B2–C1", "İleri seviyedesin. NY Interview seni bekliyor."],
+      ["C1–C2", "Mükemmel! Tüm senaryoları tamamlayabilirsin."]
+    ],
+    "questions": [
+      {
+        "q": "'She ___ to school every day.' Doğru fiil hangisi?",
+        "ctx": "Günlük rutinleri anlatıyoruz.",
+        "opts": ["go","goes","going","went"],
+        "ans": 1,
+        "exp": "3. tekil şahıs için geniş zaman 'goes' kullanılır."
+      },
+      {
+        "q": "'I have been waiting ___ two hours.' Boşluğa ne gelir?",
+        "ctx": "Süre ifadesi kullanılıyor.",
+        "opts": ["since","for","during","from"],
+        "ans": 1,
+        "exp": "Bir süre miktarı için 'for' kullanılır. 'Since' başlangıç noktası belirtir."
+      },
+      {
+        "q": "'Despite the rain, they ___ the match.' En doğru seçenek?",
+        "ctx": "Zıt anlamlı bir bağlaç var.",
+        "opts": ["finish","finished","had finished","finishing"],
+        "ans": 2,
+        "exp": "'Despite' ile past perfect daha doğal anlam verir."
+      },
+      {
+        "q": "'The report ___ by the team before the deadline.' Doğrusu?",
+        "ctx": "Pasif yapı içeren bir cümle.",
+        "opts": ["was completed","completed","has complete","completing"],
+        "ans": 0,
+        "exp": "Pasif yapı: was + past participle — 'was completed' doğrudur."
+      },
+      {
+        "q": "'Had she known the truth, she ___ differently.' Doğru yapı?",
+        "ctx": "Gerçekleşmemiş geçmiş koşul.",
+        "opts": ["would react","would have reacted","reacted","had reacted"],
+        "ans": 1,
+        "exp": "3. koşul: If + past perfect → would have + V3 yapısı kullanılır."
+      }
+    ]
+  },
+
+  "tech": {
+    "sectionLabel": "Teknoloji Stack",
+    "title": "Altında Ne Çalışıyor?",
+    "subtitle": "Her piksel, her ses, her yapay zeka yanıtı — bunlar tesadüf değil, mühendislik.",
+    "stack": [
+      { "icon": "🎮", "version": "VER. 5.4",       "name": "Unreal Engine 5",  "desc": "Lumen global aydınlatma, Nanite micro-polygon ve en üst düzey görsel sadakat. Her sahne bir AAA oyun kalitesinde." },
+      { "icon": "🤖", "version": "OFFLINE · PRIVATE","name": "Offline AI Engine","desc": "İnternet bağımlılığı olmadan anlık ve gizli yapay zeka desteği. Verileriniz sadece cihazınızda kalır." },
+      { "icon": "👁️", "version": "REAL-TIME",       "name": "Görüntü İşleme",   "desc": "El hareketleri, göz takibi ve duruş analizi ile tam immersive deneyim. Kullanıcı hareketleri simülasyonu etkiler." },
+      { "icon": "🎙️", "version": "NLP CORE",        "name": "Ses Analizi",      "desc": "Telaffuz hatalarını gerçek zamanlı tespit eden NLP motoru. Vurgu, ritim ve doğallık skorları anlık hesaplanır." }
+    ],
+    "devices": [
+      { "icon": "🥽", "name": "Meta Quest 2",     "type": "STANDALONE VR",  "fd": "5s",   "fde": "0s" },
+      { "icon": "🥽", "name": "Meta Quest 3",     "type": "MIXED REALITY",  "fd": "6s",   "fde": ".3s" },
+      { "icon": "🥽", "name": "Meta Quest 3S",    "type": "COMPACT MR",     "fd": "5.5s", "fde": ".6s" },
+      { "icon": "🎮", "name": "Quest 3 Xbox Ed.", "type": "LIMITED EDITION","fd": "7s",   "fde": ".9s" }
+    ],
+    "sysReqs": [
+      { "label": "DEPOLAMA", "value": "8 GB+",        "highlight": false },
+      { "label": "RAM",      "value": "6 GB+",        "highlight": false },
+      { "label": "İNTERNET", "value": "Gerekli Değil","highlight": true  },
+      { "label": "PLATFORM", "value": "Meta OS",      "highlight": false }
+    ]
+  },
+
+  "features": [
+    { "icon": "🤖", "title": "AI Konuşma Partnerleri", "accentClass": "av", "flicker": true,  "fd": "5s",   "fde": "0s",  "desc": "Gerçekçi tepkiler veren yapay zeka karakterleri. Sabırsızlanan barista, acelesi olan iş insanı veya meraklı bir turist. Her karakter beklenmedik yanıtlar verebilir." },
+    { "icon": "⚡", "title": "Anında Geri Bildirim",   "accentClass": "ac", "flicker": false, "fd": "6s",   "fde": ".2s", "desc": "Telaffuz ve gramer hatalarında simülasyon içi uyarılar. Sahneyi durdurmadan, konuşma akışını bozmadan gerçek zamanlı düzeltme ve skor sistemi." },
+    { "icon": "🌍", "title": "Kültürel Simülasyon",    "accentClass": "ap", "flicker": false, "fd": "7s",   "fde": ".4s", "desc": "Sadece dil değil, o kültürün içinde yaşama deneyimi. Londra nezaketi, New York hızı, Berlin sanatçı ruhu — kültürel nüanslar simülasyona işlenmiş." },
+    { "icon": "🔒", "title": "Tam Gizlilik",           "accentClass": "",   "flicker": true,  "fd": "5.5s", "fde": ".1s", "desc": "Offline AI sayesinde konuşmalarınız ve verileriniz yalnızca sizin cihazınızda. Hiçbir sunucuya gönderilmez. KVKK uyumlu, %100 yerel işlem." },
+    { "icon": "📈", "title": "Adaptif Zorluk",         "accentClass": "",   "flicker": false, "fd": "8s",   "fde": ".3s", "desc": "Konuşma düzeyinizi analiz ederek senaryolar otomatik uyarlanır. Ne çok kolay ne çok zor — daima optimal öğrenme bölgesinde kalırsınız." },
+    { "icon": "🎭", "title": "Senaryo Çeşitliliği",    "accentClass": "",   "flicker": true,  "fd": "6.5s", "fde": ".5s", "desc": "Londra'dan Tokyo'ya, Sidney'den Berlin'e düzinelerce senaryo. Her güncellemeyle yeni şehirler, yeni karakterler ve yeni kültürel deneyimler." }
+  ],
+
+  "roadmap": [
+    { "date": "Q1 2026 — Tamamlandı", "title": "Temel Altyapı & Konsept",       "desc": "UE5 proje kurulumu, offline AI motor entegrasyonu, ilk prototip senaryo ve takım oluşumu tamamlandı.",               "status": "done",  "statusLabel": "✓ TAMAMLANDI",    "statusClass": "s-done" },
+    { "date": "Q2 2026 — Devam Ediyor","title": "Beta: İlk 3 Senaryo",           "desc": "Londra Kafesi, NY İş Görüşmesi ve Berlin Sokakları senaryolarının tam hazırlanması. Kapalı beta testleri başlıyor.", "status": "wip",   "statusLabel": "⬡ DEVAM EDİYOR",   "statusClass": "s-wip" },
+    { "date": "Q3 2026 — Planlı",      "title": "Ses Analizi & Telaffuz Motoru", "desc": "Gerçek zamanlı NLP tabanlı telaffuz ve vurgu analizi. Anlık sesli geri bildirim sistemi devreye alınacak.",           "status": "plan",  "statusLabel": "◯ PLANLANDI",      "statusClass": "s-plan" },
+    { "date": "Q4 2026 — Planlı",      "title": "Açık Beta & 5 Yeni Senaryo",   "desc": "Tokyo, Sydney, Paris ve daha fazlası. Kullanıcı profili, ilerleme takibi ve adaptif zorluk algoritması.",               "status": "plan",  "statusLabel": "◯ PLANLANDI",      "statusClass": "s-plan" },
+    { "date": "2027 — Vizyon",         "title": "Tam Sürüm & Multiplayer",       "desc": "Gerçek kullanıcılarla aynı sahnede çok oyunculu senaryo modu. 20+ şehir, 50+ NPC karakteri ve abonelik modeli.",        "status": "plan",  "statusLabel": "◯ VİZYON",         "statusClass": "s-plan" }
+  ],
+
+  "faq": [
+    { "q": "ENIGMA ücretsiz mi?",                           "a": "Beta sürecindeyiz ve erişim tamamen ücretsizdir. Açık beta döneminde de ücretsiz kalmaya devam edecek. Tam sürüm fiyatlandırması toplulukla birlikte belirlenecek." },
+    { "q": "İnternetsiz gerçekten çalışıyor mu?",           "a": "Evet! Offline AI motorumuz cihazınızda yerel olarak çalışır. İlk kurulum için internet gerekebilir, sonraki tüm oturumlar tamamen offline çalışır. Uçak modunda bile ENIGMA sizi bekliyor." },
+    { "q": "Hangi dilleri destekliyor?",                    "a": "Şu an odak noktamız İngilizce. British, American, Australian ve Asian English aksanları destekleniyor. Gelecekte İspanyolca, Fransızca ve Japonca planlanıyor." },
+    { "q": "Hangi VR cihazlar destekleniyor?",              "a": "Meta Quest 2, Meta Quest 3, Meta Quest 3S ve Meta Quest 3 Xbox Edition desteklenmektedir. PC VR ve diğer platformlara genişletme planlarımız var." },
+    { "q": "Lise öğrencileri tarafından mı geliştirildi?",  "a": "Evet! 4 kişilik bir lise ekibiyiz. UE5, AI entegrasyonu, görüntü işleme ve tasarım alanlarında kendimizi yetiştirdik. Gençlerin teknolojiye bu güçle girebileceğini kanıtlıyoruz." },
+    { "q": "Betaya nasıl katılabilirim?",                   "a": "Beta katılım listesi oluşturuyoruz. Sosyal medya kanallarımızdan bize ulaşabilirsiniz. Meta Quest cihazı olan kullanıcılara öncelik verilecek." }
+  ],
+
+  "footer": {
+    "nav": {
+      "Platform": [
+        { "label": "Senaryolar",   "target": "experience" },
+        { "label": "Teknoloji",    "target": "tech" },
+        { "label": "Özellikler",   "target": "features" },
+        { "label": "Yol Haritası", "target": "roadmap" }
+      ],
+      "Şirket": [
+        { "label": "Hakkımızda",   "target": "about" },
+        { "label": "Misyon",       "target": "mission" },
+        { "label": "SSS",          "target": "faq" },
+        { "label": "Seviye Testi", "target": "level" }
+      ]
+    },
+    "socials": ["𝕏","◈","⌘","⌥"],
+    "legal": ["Çerez Politikası","KVKK","Gizlilik"]
+  },
+
+  "cookie": {
+    "text": "🍪 Bu site deneyiminizi geliştirmek için çerezler kullanmaktadır. KVKK kapsamında verileriniz korunmaktadır.",
+    "accept": "Kabul Et",
+    "decline": "Kapat"
+  },
+
+  "music": {
+    "label": "Lo-Fi Synthwave",
+    "playingLabel": "Müziği Durdur"
+  }
+}

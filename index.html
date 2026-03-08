@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project ENIGMA — The Silent Breaker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&family=Exo+2:wght@100;200;300;400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── BG ─────────────────────────────── -->
+<div class="bg-noise"></div>
+<div class="bg-grid"></div>
+
+<!-- ── CURSOR ─────────────────────────── -->
+<div class="cur"      id="cur"></div>
+<div class="cur-ring" id="curRing"></div>
+
+<!-- ── NAV ────────────────────────────── -->
+<nav id="mainNav">
+  <span class="nav-logo" id="navLogo">PROJECT ENIGMA</span>
+  <ul class="nav-links">
+    <li><a data-s="about">Hakkımızda</a></li>
+    <li><a data-s="experience">Deneyim</a></li>
+    <li><a data-s="level">Seviye Testi</a></li>
+    <li><a data-s="tech">Teknoloji</a></li>
+    <li><a data-s="features">Özellikler</a></li>
+    <li><a data-s="roadmap">Yol Haritası</a></li>
+    <li><a data-s="faq">SSS</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="icon-btn" id="themeBtn">🌙</button>
+    <button class="icon-btn" id="topBtn" style="display:none">↑</button>
+  </div>
+  <div class="nav-prog" id="navProg"></div>
+</nav>
+
+<!-- ── HERO ────────────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="badge"><span class="badge-dot"></span>VR Language Simulation — Beta 0.1</div>
+    <h1 class="hero-title">
+      <span class="glitch">ENIGMA:</span><br>
+      Konuş, Keşfet<br>ve Dünyayı Çöz.
+    </h1>
+    <p class="hero-sub">
+      İngilizceyi bir ders olmaktan çıkardık,
+      <em>yaşayan bir simülasyona dönüştürdük.</em>
+      Unreal Engine 5 ve yapay zekanın gücüyle sesiniz artık bir dünya inşa ediyor.
+    </p>
+    <div class="hero-btns">
+      <button class="btn-p" data-s="experience"><span>Deneyimi Keşfet</span><span class="arr">→</span></button>
+      <button class="btn-g" data-s="level">Seviyeni Test Et</button>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hstat-val"><span class="cu" data-t="12">0</span><span class="hstat-sfx">+</span></div><div class="hstat-lbl">Senaryo</div></div>
+      <div><div class="hstat-val"><span class="cu" data-t="4">0</span></div><div class="hstat-lbl">VR Cihazı</div></div>
+      <div><div class="hstat-val"><span class="cu" data-t="100">0</span><span class="hstat-sfx">%</span></div><div class="hstat-lbl">Offline AI</div></div>
+      <div><div class="hstat-val">0<span class="hstat-sfx">₺</span></div><div class="hstat-lbl">Beta Erişim</div></div>
+    </div>
+  </div>
+
+  <!-- Floating Visual -->
+  <div class="hero-vis">
+    <div class="orb"></div>
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <div class="ring r3"></div>
+    <div class="vrc">
+      <div class="vr-e">🥽</div>
+      <div class="vr-lbl">ENIGMA // ONLINE</div>
+    </div>
+    <div class="ft c" style="top:12%;left:4%;--fd:5s;--fde:0s">Hello, World!</div>
+    <div class="ft p" style="top:22%;right:6%;--fd:6.5s;--fde:.5s">¿Cómo estás?</div>
+    <div class="ft g" style="bottom:30%;left:0%;--fd:7s;--fde:1s">こんにちは</div>
+    <div class="ft c" style="bottom:18%;right:4%;--fd:5.5s;--fde:1.5s">Bonjour!</div>
+    <div class="ft"   style="top:48%;left:-4%;--fd:8s;--fde:.8s;color:var(--muted);border-color:var(--border)">Hallo!</div>
+    <div class="ft p" style="top:65%;right:2%;--fd:6s;--fde:2s">Ciao!</div>
+  </div>
+
+  <div class="scroll-hint"><div class="scroll-line"></div>SCROLL</div>
+</section>
+
+<!-- ── STATS STRIP ──────────────────────── -->
+<div class="stats-strip" id="statsStrip">
+  <div class="stat-item"><div class="stat-num"><span class="cu" data-t="3">0</span><span class="stat-sfx">+</span></div><div class="stat-lbl">Şehir Simülasyonu</div></div>
+  <div class="stat-item"><div class="stat-num"><span class="cu" data-t="8">0</span><span class="stat-sfx">k</span></div><div class="stat-lbl">Kelime Havuzu</div></div>
+  <div class="stat-item"><div class="stat-num"><span class="cu" data-t="4">0</span></div><div class="stat-lbl">Takım Üyesi</div></div>
+  <div class="stat-item"><div class="stat-num"><span class="cu" data-t="1">0</span></div><div class="stat-lbl">AI Motor</div></div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ── ABOUT ───────────────────────────── -->
+<section class="sp" id="about">
+  <div class="about-grid">
+    <div class="fi">
+      <div class="sec-lbl">Biz Kimiz</div>
+      <h2 class="sec-title">Hayalleri <span class="av">Kodla</span> Birleştiren<br><span class="ac">4 Lise Öğrencisi</span></h2>
+      <div class="about-text">
+        <p>Biz, İngilizce öğrenmeyi daha hızlı, rahat ve kalıcı hale getirmek için bir araya gelmiş <strong>4 kişilik bir lise grubuyuz.</strong> Sınırları sadece kodlarla değil, hayallerimizle zorluyoruz.</p>
+        <p>Bir öğretmen değil, bir <strong>simülasyon</strong> inşa ettik. Çünkü en iyi öğrenme, yaşandığında gerçekleşir. Okuldan sonra geçirilen saatler, bugün Unreal Engine ve yapay zeka motoruna dönüştü.</p>
+        <p>Project ENIGMA, bir proje değil — <strong>bir manifestodur.</strong></p>
+      </div>
+    </div>
+    <div class="team-grid fi">
+      <div class="tc-card"><div class="tc-av">👨‍💻</div><div class="tc-role">Lead Developer</div><div class="tc-name">UE5 Architect</div></div>
+      <div class="tc-card"><div class="tc-av">🧠</div><div class="tc-role">AI Engineer</div><div class="tc-name">ML Pipeline</div></div>
+      <div class="tc-card"><div class="tc-av">🎨</div><div class="tc-role">Creative Director</div><div class="tc-name">World Designer</div></div>
+      <div class="tc-card"><div class="tc-av">📡</div><div class="tc-role">Systems Architect</div><div class="tc-name">Backend Core</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── MISSION ──────────────────────────── -->
+<section class="sp" id="mission">
+  <div style="text-align:center;margin-bottom:2.5rem" class="fi">
+    <div class="sec-lbl" style="justify-content:center">Neden Varız</div>
+    <h2 class="sec-title">Misyon & <span class="ap">Hedef</span></h2>
+  </div>
+  <div class="mission-grid">
+    <div class="mc fi">
+      <span class="mc-num">01 / MİSYON</span>
+      <span class="mc-icon">⚡</span>
+      <h3>Sessizliği <span class="av">Bozmak</span></h3>
+      <p>Dilin sınırlarını ortadan kaldırmak. <strong style="color:var(--plat)">Unreal Engine 5</strong> ve Yapay Zeka gücüyle, sesinizin dünyayı şekillendirdiği dijital bir evren inşa ediyoruz.</p>
+    </div>
+    <div class="mc fi">
+      <span class="mc-num">02 / HEDEF</span>
+      <span class="mc-icon" style="animation-delay:.5s">🌍</span>
+      <h3>Sınır <span class="ac">Yok</span></h3>
+      <p>Yurt dışına gitme zorunluluğunu ortadan kaldırıyoruz. Herkesin kendi odasında, <strong style="color:var(--plat)">dünyanın herhangi bir yerindeymiş gibi</strong> doğal ve akıcı konuşmasını sağlamak.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── SCENARIOS ────────────────────────── -->
+<section class="sp" id="experience">
+  <div class="exp-wrap">
+    <div class="fi" style="margin-bottom:1.8rem">
+      <div class="sec-lbl">ENIGMA Deneyimi</div>
+      <h2 class="sec-title">Bir Ders Değil,<br><span class="av">Bir Senaryo</span> Yaşıyorsunuz</h2>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="stabs">
+      <button class="stab act" data-p="s0">☕ Londra</button>
+      <button class="stab"     data-p="s1">🏢 New York</button>
+      <button class="stab"     data-p="s2">🎨 Berlin</button>
+      <button class="stab"     data-p="s3">🚕 Tokyo</button>
+      <button class="stab"     data-p="s4">🏖️ Sydney</button>
+    </div>
+
+    <!-- Panel 0: London -->
+    <div class="spanel act" id="s0">
+      <div class="sp-vis">
+        <div class="sp-city">📍 London, UK</div>
+        <div class="sp-diff db">BEGINNER</div>
+        <span class="sp-scene">☕</span>
+      </div>
+      <div class="sp-info">
+        <h3>Shoreditch <span class="ac">Café</span></h3>
+        <p>Barista ile sipariş verirken British aksanı, günlük konuşma kalıplarını ve sosyal etiği öğren. AI barista sana sabırsızlanıyor!</p>
+        <div class="sp-meta">
+          <div class="sp-mi"><div class="sp-ml">Süre</div><div class="sp-mv">10–15 dk</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kelime</div><div class="sp-mv">~80 yeni</div></div>
+          <div class="sp-mi"><div class="sp-ml">Aksan</div><div class="sp-mv">British EN</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kültür</div><div class="sp-mv">Nezaket</div></div>
+        </div>
+        <div class="sp-tags">
+          <span class="chip">SOSYAL</span><span class="chip">GÜNDELİK</span><span class="chip">BRITISH-EN</span><span class="chip">AI NPC</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 1: New York -->
+    <div class="spanel" id="s1">
+      <div class="sp-vis">
+        <div class="sp-city">📍 New York, USA</div>
+        <div class="sp-diff da">ADVANCED</div>
+        <span class="sp-scene">🏢</span>
+      </div>
+      <div class="sp-info">
+        <h3>Corporate <span class="ap">Interview</span></h3>
+        <p>Manhattan'da bir iş görüşmesi simülasyonu. Profesyonel dil, özgüven inşası ve iş İngilizcesi terminolojisi. HR yapay zekası zor sorular soruyor!</p>
+        <div class="sp-meta">
+          <div class="sp-mi"><div class="sp-ml">Süre</div><div class="sp-mv">20–30 dk</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kelime</div><div class="sp-mv">~150 yeni</div></div>
+          <div class="sp-mi"><div class="sp-ml">Aksan</div><div class="sp-mv">US EN</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kültür</div><div class="sp-mv">İş Dünyası</div></div>
+        </div>
+        <div class="sp-tags">
+          <span class="chip">İŞ İNGİLİZCESİ</span><span class="chip">PROFESYONEL</span><span class="chip">US-EN</span><span class="chip">HR AI</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 2: Berlin -->
+    <div class="spanel" id="s2">
+      <div class="sp-vis">
+        <div class="sp-city">📍 Berlin, Germany</div>
+        <div class="sp-diff di">INTERMEDIATE</div>
+        <span class="sp-scene">🎨</span>
+      </div>
+      <div class="sp-info">
+        <h3>Street Art <span class="ag">District</span></h3>
+        <p>Kreuzberg'de sokak sanatçısıyla sohbet. Kültürel farklar, sanat terminolojisi ve informal konuşma yapısı. Sadece dil değil, bir kültür deneyimi.</p>
+        <div class="sp-meta">
+          <div class="sp-mi"><div class="sp-ml">Süre</div><div class="sp-mv">12–18 dk</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kelime</div><div class="sp-mv">~100 yeni</div></div>
+          <div class="sp-mi"><div class="sp-ml">Aksan</div><div class="sp-mv">Euro EN</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kültür</div><div class="sp-mv">Sanat</div></div>
+        </div>
+        <div class="sp-tags">
+          <span class="chip">KÜLTÜREL</span><span class="chip">INFORMAL</span><span class="chip">SANAT</span><span class="chip">EURO-EN</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 3: Tokyo -->
+    <div class="spanel" id="s3">
+      <div class="sp-vis">
+        <div class="sp-city">📍 Tokyo, Japan</div>
+        <div class="sp-diff di">INTERMEDIATE</div>
+        <span class="sp-scene">🚕</span>
+      </div>
+      <div class="sp-info">
+        <h3>Tokyo <span class="av">Taksi</span></h3>
+        <p>Gece yarısı Tokyo'da bir takside sürücüyle konuşuyorsun. Yön tarifi, şehir kültürü ve karışık aksanlar. Gerçek hayat her zaman net değildir!</p>
+        <div class="sp-meta">
+          <div class="sp-mi"><div class="sp-ml">Süre</div><div class="sp-mv">8–12 dk</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kelime</div><div class="sp-mv">~70 yeni</div></div>
+          <div class="sp-mi"><div class="sp-ml">Aksan</div><div class="sp-mv">Asian EN</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kültür</div><div class="sp-mv">Japonya</div></div>
+        </div>
+        <div class="sp-tags">
+          <span class="chip">YÖN</span><span class="chip">KÜLTÜREL</span><span class="chip">GECEHAYATİ</span><span class="chip">ASIAN-EN</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Panel 4: Sydney -->
+    <div class="spanel" id="s4">
+      <div class="sp-vis">
+        <div class="sp-city">📍 Sydney, Australia</div>
+        <div class="sp-diff db">BEGINNER</div>
+        <span class="sp-scene">🏖️</span>
+      </div>
+      <div class="sp-info">
+        <h3>Bondi <span class="ac">Beach</span></h3>
+        <p>Sydney plajında sörf yapan biriyle tanışıyorsun. Avustralya slengi, gevşek konuşma ritmi ve sahil kültürü. Dil öğrenmenin en eğlenceli hali!</p>
+        <div class="sp-meta">
+          <div class="sp-mi"><div class="sp-ml">Süre</div><div class="sp-mv">10–14 dk</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kelime</div><div class="sp-mv">~90 yeni</div></div>
+          <div class="sp-mi"><div class="sp-ml">Aksan</div><div class="sp-mv">Aussie EN</div></div>
+          <div class="sp-mi"><div class="sp-ml">Kültür</div><div class="sp-mv">Avustralya</div></div>
+        </div>
+        <div class="sp-tags">
+          <span class="chip">SLANG</span><span class="chip">RAHAT</span><span class="chip">AUSSIE-EN</span><span class="chip">SOSYAL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── LEVEL TEST ────────────────────────── -->
+<section class="sp" id="level">
+  <div class="level-wrap">
+    <div class="fi" style="text-align:center;margin-bottom:2.2rem">
+      <div class="sec-lbl" style="justify-content:center">Ücretsiz Test</div>
+      <h2 class="sec-title">İngilizce <span class="ac">Seviyeni</span> Keşfet</h2>
+      <p style="color:var(--muted);font-weight:300;font-size:.92rem;max-width:420px;margin:.4rem auto 0">
+        5 soruluk hızlı test ile sana en uygun ENIGMA senaryosunu buluyoruz.
+      </p>
+    </div>
+    <div class="quiz-box fi" id="quizBox">
+      <div class="qpbar"><div class="qpfill" id="qpf" style="width:0%"></div></div>
+      <div id="qc"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── TECH ─────────────────────────────── -->
+<section class="sp" id="tech">
+  <div class="tech-wrap">
+    <div class="fi">
+      <div class="sec-lbl">Teknoloji Stack</div>
+      <h2 class="sec-title">Altında <span class="ac">Ne Çalışıyor?</span></h2>
+      <p style="color:var(--muted);font-weight:300;line-height:1.8;margin-bottom:1.3rem;font-size:.9rem">
+        Her piksel, her ses, her yapay zeka yanıtı — bunlar tesadüf değil, mühendislik.
+      </p>
+      <div class="tcard"><div class="tcard-head"><div class="tcard-ico">🎮</div><div><div class="tcard-ver">VER. 5.4</div><div class="tcard-name">Unreal Engine 5</div></div></div><div class="tcard-desc">Lumen global aydınlatma, Nanite micro-polygon ve en üst düzey görsel sadakat. Her sahne bir AAA oyun kalitesinde.</div></div>
+      <div class="tcard"><div class="tcard-head"><div class="tcard-ico">🤖</div><div><div class="tcard-ver">OFFLINE · PRIVATE</div><div class="tcard-name">Offline AI Engine</div></div></div><div class="tcard-desc">İnternet bağımlılığı olmadan anlık ve gizli yapay zeka desteği. Verileriniz sadece cihazınızda kalır.</div></div>
+      <div class="tcard"><div class="tcard-head"><div class="tcard-ico">👁️</div><div><div class="tcard-ver">REAL-TIME</div><div class="tcard-name">Görüntü İşleme</div></div></div><div class="tcard-desc">El hareketleri, göz takibi ve duruş analizi ile tam immersive deneyim. Kullanıcı hareketleri simülasyonu etkiler.</div></div>
+      <div class="tcard"><div class="tcard-head"><div class="tcard-ico">🎙️</div><div><div class="tcard-ver">NLP CORE</div><div class="tcard-name">Ses Analizi</div></div></div><div class="tcard-desc">Telaffuz hatalarını gerçek zamanlı tespit eden NLP motoru. Vurgu, ritim ve doğallık skorları anlık hesaplanır.</div></div>
+    </div>
+
+    <div class="devices fi">
+      <div class="sec-lbl">Desteklenen Cihazlar</div>
+      <h3>Meta Quest <span class="av">Serisi</span></h3>
+      <div class="dev-grid">
+        <div class="dc" style="--fd:5s;--fde:0s"><div class="dc-ico">🥽</div><div><div class="dc-name">Meta Quest 2</div><div class="dc-type">STANDALONE VR</div></div><div class="dc-dot"></div></div>
+        <div class="dc" style="--fd:6s;--fde:.3s"><div class="dc-ico">🥽</div><div><div class="dc-name">Meta Quest 3</div><div class="dc-type">MIXED REALITY</div></div><div class="dc-dot"></div></div>
+        <div class="dc" style="--fd:5.5s;--fde:.6s"><div class="dc-ico">🥽</div><div><div class="dc-name">Meta Quest 3S</div><div class="dc-type">COMPACT MR</div></div><div class="dc-dot"></div></div>
+        <div class="dc" style="--fd:7s;--fde:.9s"><div class="dc-ico">🎮</div><div><div class="dc-name">Quest 3 Xbox Ed.</div><div class="dc-type">LIMITED EDITION</div></div><div class="dc-dot"></div></div>
+      </div>
+      <div class="sec-lbl" style="margin-top:2rem">Sistem Gereksinimleri</div>
+      <div class="sys-grid">
+        <div class="sg"><div class="sg-lbl">DEPOLAMA</div><div class="sg-val">8 GB+</div></div>
+        <div class="sg"><div class="sg-lbl">RAM</div><div class="sg-val">6 GB+</div></div>
+        <div class="sg"><div class="sg-lbl">İNTERNET</div><div class="sg-val hi">Gerekli Değil</div></div>
+        <div class="sg"><div class="sg-lbl">PLATFORM</div><div class="sg-val">Meta OS</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── FEATURES ──────────────────────────── -->
+<section class="sp" id="features">
+  <div style="text-align:center;max-width:1150px;margin:0 auto" class="fi">
+    <div class="sec-lbl" style="justify-content:center">Özellikler</div>
+    <h2 class="sec-title"><span class="ap">Project ENIGMA</span>'yı Farklı Kılan Nedir?</h2>
+  </div>
+  <div class="feat-grid">
+    <div class="fc flick fi" style="--fd:5s;--fde:0s">  <span class="fc-ico">🤖</span><div class="fc-title av">AI Konuşma Partnerleri</div><div class="fc-desc">Gerçekçi tepkiler veren yapay zeka karakterleri. Sabırsızlanan barista, acelesi olan iş insanı veya meraklı bir turist. Her karakter beklenmedik yanıtlar verebilir.</div></div>
+    <div class="fc fi" style="transition-delay:.07s;--fd:6s;--fde:.2s">  <span class="fc-ico">⚡</span><div class="fc-title ac">Anında Geri Bildirim</div><div class="fc-desc">Telaffuz ve gramer hatalarında simülasyon içi uyarılar. Sahneyi durdurmadan, konuşma akışını bozmadan gerçek zamanlı düzeltme ve skor sistemi.</div></div>
+    <div class="fc fi" style="transition-delay:.14s;--fd:7s;--fde:.4s">  <span class="fc-ico">🌍</span><div class="fc-title ap">Kültürel Simülasyon</div><div class="fc-desc">Sadece dil değil, o kültürün içinde yaşama deneyimi. Londra nezaketi, New York hızı, Berlin sanatçı ruhu — kültürel nüanslar simülasyona işlenmiş.</div></div>
+    <div class="fc flick fi" style="transition-delay:.21s;--fd:5.5s;--fde:.1s"><span class="fc-ico">🔒</span><div class="fc-title">Tam Gizlilik</div><div class="fc-desc">Offline AI sayesinde konuşmalarınız ve verileriniz yalnızca sizin cihazınızda. Hiçbir sunucuya gönderilmez. KVKK uyumlu, %100 yerel işlem.</div></div>
+    <div class="fc fi" style="transition-delay:.28s;--fd:8s;--fde:.3s">  <span class="fc-ico">📈</span><div class="fc-title">Adaptif Zorluk</div><div class="fc-desc">Konuşma düzeyinizi analiz ederek senaryolar otomatik uyarlanır. Ne çok kolay ne çok zor — daima optimal öğrenme bölgesinde kalırsınız.</div></div>
+    <div class="fc flick fi" style="transition-delay:.35s;--fd:6.5s;--fde:.5s"><span class="fc-ico">🎭</span><div class="fc-title">Senaryo Çeşitliliği</div><div class="fc-desc">Londra'dan Tokyo'ya, Sidney'den Berlin'e düzinelerce senaryo. Her güncellemeyle yeni şehirler, yeni karakterler ve yeni kültürel deneyimler.</div></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── ROADMAP ───────────────────────────── -->
+<section class="sp" id="roadmap">
+  <div class="rm-wrap">
+    <div class="fi" style="margin-bottom:2.8rem">
+      <div class="sec-lbl">Yol Haritası</div>
+      <h2 class="sec-title">Nereye <span class="av">Gidiyoruz?</span></h2>
+      <p style="color:var(--muted);font-weight:300;font-size:.92rem">Şeffaflık ilkemizle geliştirme sürecimizi açık paylaşıyoruz.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item done fi"><div class="tl-dot"></div><div class="tl-date">Q1 2026 — Tamamlandı</div><div class="tl-title">Temel Altyapı & Konsept</div><div class="tl-desc">UE5 proje kurulumu, offline AI motor entegrasyonu, ilk prototip senaryo ve takım oluşumu tamamlandı.</div><div class="tl-s s-done">✓ TAMAMLANDI</div></div>
+      <div class="tl-item fi">      <div class="tl-dot"></div><div class="tl-date">Q2 2026 — Devam Ediyor</div><div class="tl-title">Beta: İlk 3 Senaryo</div><div class="tl-desc">Londra Kafesi, NY İş Görüşmesi ve Berlin Sokakları senaryolarının tam hazırlanması. Kapalı beta testleri başlıyor.</div><div class="tl-s s-wip">⬡ DEVAM EDİYOR</div></div>
+      <div class="tl-item fi">      <div class="tl-dot"></div><div class="tl-date">Q3 2026 — Planlı</div><div class="tl-title">Ses Analizi & Telaffuz Motoru</div><div class="tl-desc">Gerçek zamanlı NLP tabanlı telaffuz ve vurgu analizi. Anlık sesli geri bildirim sistemi devreye alınacak.</div><div class="tl-s s-plan">◯ PLANLANDI</div></div>
+      <div class="tl-item fi">      <div class="tl-dot"></div><div class="tl-date">Q4 2026 — Planlı</div><div class="tl-title">Açık Beta & 5 Yeni Senaryo</div><div class="tl-desc">Tokyo, Sydney, Paris ve daha fazlası. Kullanıcı profili, ilerleme takibi ve adaptif zorluk algoritması.</div><div class="tl-s s-plan">◯ PLANLANDI</div></div>
+      <div class="tl-item fi">      <div class="tl-dot"></div><div class="tl-date">2027 — Vizyon</div><div class="tl-title">Tam Sürüm & Multiplayer</div><div class="tl-desc">Gerçek kullanıcılarla aynı sahnede çok oyunculu senaryo modu. 20+ şehir, 50+ NPC karakteri ve abonelik modeli.</div><div class="tl-s s-plan">◯ VİZYON</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── FAQ ──────────────────────────────── -->
+<section class="sp" id="faq">
+  <div class="faq-wrap">
+    <div class="fi" style="text-align:center;margin-bottom:2.2rem">
+      <div class="sec-lbl" style="justify-content:center">SSS</div>
+      <h2 class="sec-title">Sıkça Sorulan <span class="ac">Sorular</span></h2>
+    </div>
+    <div class="fi">
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">ENIGMA ücretsiz mi?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Beta sürecindeyiz ve erişim tamamen ücretsizdir. Açık beta döneminde de ücretsiz kalmaya devam edecek. Tam sürüm fiyatlandırması toplulukla birlikte belirlenecek.</div></div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">İnternetsiz gerçekten çalışıyor mu?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Evet! Offline AI motorumuz cihazınızda yerel olarak çalışır. İlk kurulum için internet gerekebilir, sonraki tüm oturumlar tamamen offline çalışır. Uçak modunda bile ENIGMA sizi bekliyor.</div></div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">Hangi dilleri destekliyor?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Şu an odak noktamız İngilizce. British, American, Australian ve Asian English aksanları destekleniyor. Gelecekte İspanyolca, Fransızca ve Japonca planlanıyor.</div></div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">Hangi VR cihazlar destekleniyor?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Meta Quest 2, Meta Quest 3, Meta Quest 3S ve Meta Quest 3 Xbox Edition desteklenmektedir. PC VR ve diğer platformlara genişletme planlarımız var.</div></div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">Lise öğrencileri tarafından mı geliştirildi?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Evet! 4 kişilik bir lise ekibiyiz. UE5, AI entegrasyonu, görüntü işleme ve tasarım alanlarında kendimizi yetiştirdik. Gençlerin teknolojiye bu güçle girebileceğini kanıtlıyoruz.</div></div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qt">Betaya nasıl katılabilirim?</span><span class="faq-ico">+</span></div><div class="faq-a"><div class="faq-ai">Beta katılım listesi oluşturuyoruz. Sosyal medya kanallarımızdan bize ulaşabilirsiniz. Meta Quest cihazı olan kullanıcılara öncelik verilecek.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ── FOOTER ────────────────────────────── -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <span class="foot-logo">PROJECT ENIGMA</span>
+      <p class="foot-desc">The Silent Breaker. Sessizliği bozan, dillerin sınırını ortadan kaldıran VR dil simülasyonu. Unreal Engine 5 × Offline AI.</p>
+      <div class="foot-socials">
+        <button class="soc-btn">𝕏</button>
+        <button class="soc-btn">◈</button>
+        <button class="soc-btn">⌘</button>
+        <button class="soc-btn">⌥</button>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Platform</h4>
+      <ul>
+        <li><a data-s="experience">Senaryolar</a></li>
+        <li><a data-s="tech">Teknoloji</a></li>
+        <li><a data-s="features">Özellikler</a></li>
+        <li><a data-s="roadmap">Yol Haritası</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Şirket</h4>
+      <ul>
+        <li><a data-s="about">Hakkımızda</a></li>
+        <li><a data-s="mission">Misyon</a></li>
+        <li><a data-s="faq">SSS</a></li>
+        <li><a data-s="level">Seviye Testi</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bot">
+    <span class="foot-copy">© 2026 Project ENIGMA — The Silent Breaker. Tüm hakları saklıdır.</span>
+    <div class="foot-legal">
+      <a onclick="document.getElementById('cookieBnr').classList.add('show');return false">Çerez Politikası</a>
+      <a>KVKK</a>
+      <a>Gizlilik</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── FABs ──────────────────────────────── -->
+<div class="fab-wrap">
+  <button class="fab" id="musicFab">♫<span class="fab-tip">Lo-Fi Synthwave</span></button>
+  <button class="fab" id="themeFab">🌙<span class="fab-tip">Tema Değiştir</span></button>
+</div>
+
+<!-- ── COOKIE ────────────────────────────── -->
+<div class="cookie" id="cookieBnr">
+  <p>🍪 Bu site deneyiminizi geliştirmek için çerezler kullanmaktadır. KVKK kapsamında verileriniz korunmaktadır.</p>
+  <div class="cookie-btns">
+    <button class="cb-a" onclick="document.getElementById('cookieBnr').classList.remove('show')">Kabul Et</button>
+    <button class="cb-d" onclick="document.getElementById('cookieBnr').classList.remove('show')">Kapat</button>
+  </div>
+</div>
+
+<!-- ── SCRIPT ────────────────────────────── -->
+<script>
+/* ── SCROLL HELPER ──────────────────────── */
+function goTo(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 75, behavior: 'smooth' });
+}
+
+/* ── DATA-S LINKS ───────────────────────── */
+document.querySelectorAll('[data-s]').forEach(function(el) {
+  el.addEventListener('click', function(e) {
+    e.preventDefault(); e.stopPropagation();
+    goTo(this.dataset.s);
+  });
+});
+document.getElementById('navLogo').addEventListener('click', function(e) {
+  e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ── SCROLL PROGRESS + ACTIVE NAV ──────── */
+var nprog  = document.getElementById('navProg');
+var topBtn = document.getElementById('topBtn');
+var SECS   = ['home','about','mission','experience','level','tech','features','roadmap','faq'];
+window.addEventListener('scroll', function() {
+  var pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  nprog.style.width = pct + '%';
+  topBtn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+  var cur = 'home';
+  SECS.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 200) cur = id;
+  });
+  document.querySelectorAll('.nav-links a').forEach(function(a) {
+    a.classList.toggle('act', a.dataset.s === cur);
+  });
+}, { passive: true });
+topBtn.addEventListener('click', function(e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+/* ── THEME ──────────────────────────────── */
+var dark = true;
+function setTheme(d) {
+  dark = d;
+  document.documentElement.setAttribute('data-theme', d ? 'dark' : 'light');
+  document.getElementById('themeBtn').textContent = d ? '🌙' : '☀️';
+  var fab = document.getElementById('themeFab');
+  fab.childNodes[0].textContent = d ? '🌙' : '☀️';
+  fab.querySelector('.fab-tip').textContent = d ? 'Light Moda Geç' : 'Dark Moda Geç';
+}
+document.getElementById('themeBtn').addEventListener('click',  function(e) { e.preventDefault(); setTheme(!dark); });
+document.getElementById('themeFab').addEventListener('click',  function(e) { e.preventDefault(); setTheme(!dark); });
+
+/* ── MUSIC ──────────────────────────────── */
+var mOn = false;
+document.getElementById('musicFab').addEventListener('click', function(e) {
+  e.preventDefault();
+  mOn = !mOn;
+  this.childNodes[0].textContent = mOn ? '⏸' : '♫';
+  this.querySelector('.fab-tip').textContent = mOn ? 'Müziği Durdur' : 'Lo-Fi Synthwave';
+  this.classList.toggle('pls', mOn);
+});
+document.querySelectorAll('.soc-btn').forEach(function(b) {
+  b.addEventListener('click', function(e) { e.preventDefault(); });
+});
+
+/* ── CURSOR ─────────────────────────────── */
+var curEl  = document.getElementById('cur');
+var ringEl = document.getElementById('curRing');
+var cx = 0, cy = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', function(e) {
+  cx = e.clientX; cy = e.clientY;
+  curEl.style.left = cx - 5 + 'px'; curEl.style.top = cy - 5 + 'px';
+});
+(function loop() {
+  rx += (cx - rx) * .1; ry += (cy - ry) * .1;
+  ringEl.style.left = rx - 17 + 'px'; ringEl.style.top = ry - 17 + 'px';
+  requestAnimationFrame(loop);
+})();
+document.querySelectorAll('a, button, input, textarea').forEach(function(el) {
+  el.addEventListener('mouseenter', function() { curEl.style.transform = 'scale(2.2)'; ringEl.style.borderColor = 'rgba(138,43,226,.9)'; });
+  el.addEventListener('mouseleave', function() { curEl.style.transform = 'scale(1)';   ringEl.style.borderColor = 'rgba(138,43,226,.5)'; });
+});
+
+/* ── FADE-IN OBSERVER ───────────────────── */
+var fobs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) { if (e.isIntersecting) e.target.classList.add('vis'); });
+}, { threshold: .1 });
+document.querySelectorAll('.fi').forEach(function(el) { fobs.observe(el); });
+
+/* ── COUNT UP ───────────────────────────── */
+var cobs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e) {
+    if (!e.isIntersecting || e.target.dataset.done) return;
+    e.target.dataset.done = '1';
+    var target = +e.target.dataset.t;
+    var inc = target / (1500 / 16); var val = 0;
+    var t = setInterval(function() {
+      val = Math.min(val + inc, target);
+      e.target.textContent = Math.floor(val);
+      if (val >= target) clearInterval(t);
+    }, 16);
+  });
+}, { threshold: .5 });
+document.querySelectorAll('.cu').forEach(function(el) { cobs.observe(el); });
+
+/* ── SCENARIO TABS ──────────────────────── */
+document.querySelectorAll('.stab').forEach(function(btn) {
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelectorAll('.stab').forEach(function(b) { b.classList.remove('act'); });
+    document.querySelectorAll('.spanel').forEach(function(p) { p.classList.remove('act'); });
+    btn.classList.add('act');
+    var panel = document.getElementById(btn.dataset.p);
+    if (panel) panel.classList.add('act');
+  });
+});
+
+/* ── FEATURE CARD GLOW ──────────────────── */
+document.querySelectorAll('.fc').forEach(function(card) {
+  card.addEventListener('mousemove', function(e) {
+    var r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', ((e.clientX - r.left) / r.width  * 100) + '%');
+    card.style.setProperty('--my', ((e.clientY - r.top)  / r.height * 100) + '%');
+  });
+});
+
+/* ── HERO PARALLAX ──────────────────────── */
+document.addEventListener('mousemove', function(e) {
+  var vis = document.querySelector('.hero-vis');
+  if (!vis) return;
+  var xf = (e.clientX / window.innerWidth  - .5) * 16;
+  var yf = (e.clientY / window.innerHeight - .5) * 16;
+  vis.style.transform = 'translateY(-50%) translate(' + xf * .22 + 'px,' + yf * .22 + 'px)';
+});
+
+/* ── FAQ ────────────────────────────────── */
+document.querySelectorAll('.faq-q').forEach(function(q) {
+  q.addEventListener('click', function(e) {
+    e.preventDefault();
+    var item = q.parentElement;
+    var was  = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+    if (!was) item.classList.add('open');
+  });
+});
+
+/* ── QUIZ ───────────────────────────────── */
+var QS = [
+  { q:"'She ___ to school every day.' Doğru fiil hangisi?", ctx:"Günlük rutinleri anlatıyoruz.", opts:["go","goes","going","went"], ans:1, exp:"3. tekil şahıs için geniş zaman 'goes' kullanılır." },
+  { q:"'I have been waiting ___ two hours.' Boşluğa ne gelir?", ctx:"Süre ifadesi kullanılıyor.", opts:["since","for","during","from"], ans:1, exp:"Bir süre miktarı için 'for' kullanılır." },
+  { q:"'Despite the rain, they ___ the match.' En doğru seçenek?", ctx:"Zıt anlamlı bir bağlaç var.", opts:["finish","finished","had finished","finishing"], ans:2, exp:"'Despite' ile past perfect daha doğal anlam verir." },
+  { q:"'The report ___ by the team before the deadline.' Doğrusu?", ctx:"Pasif yapı içeren bir cümle.", opts:["was completed","completed","has complete","completing"], ans:0, exp:"Pasif yapı: was + past participle — 'was completed' doğrudur." },
+  { q:"'Had she known the truth, she ___ differently.' Doğru yapı?", ctx:"Gerçekleşmemiş geçmiş koşul.", opts:["would react","would have reacted","reacted","had reacted"], ans:1, exp:"3. koşul: If + past perfect → would have + V3 yapısı kullanılır." }
+];
+var LVS = [
+  ["A1–A2","Başlangıç seviyesindesin. London Café senaryosuyla başla!"],
+  ["A2–B1","Temel seviyeyi geçiyorsun. Berlin Street Art tam sana göre."],
+  ["B1–B2","Orta seviyedesin. Tokyo & Sydney senaryoları ideal."],
+  ["B2–C1","İleri seviyedesin. NY Interview seni bekliyor."],
+  ["C1–C2","Mükemmel! Tüm senaryoları tamamlayabilirsin."]
+];
+var qi = 0, sc = 0, ans = false;
+
+function rQ() {
+  var box = document.getElementById('qc');
+  if (qi >= QS.length) {
+    var li = Math.min(Math.floor(sc / QS.length * 5), 4);
+    var lv = LVS[li];
+    box.innerHTML = '<div class="quiz-res show"><div class="qr-score">' + sc + '/' + QS.length + '</div><div class="qr-lv">' + lv[0] + ' SEVİYESİ</div><div class="qr-desc">' + lv[1] + '</div><button class="btn-g" onclick="qi=0;sc=0;ans=false;rQ()" style="margin:0 auto;display:inline-flex">Tekrar Dene →</button></div>';
+    document.getElementById('qpf').style.width = '100%';
+    return;
+  }
+  var q = QS[qi];
+  document.getElementById('qpf').style.width = (qi / QS.length * 100) + '%';
+  ans = false;
+  var opts = q.opts.map(function(o, i) { return '<button class="qopt" onclick="chk(' + i + ')">' + o + '</button>'; }).join('');
+  var nxt  = qi < QS.length - 1 ? 'Sonraki Soru →' : 'Sonucu Gör →';
+  box.innerHTML = '<div style="font-family:\'Space Mono\',monospace;font-size:.58rem;color:var(--muted);letter-spacing:.14em;margin-bottom:.9rem">SORU ' + (qi + 1) + ' / ' + QS.length + '</div><div class="quiz-q">' + q.q + '</div><div class="quiz-ctx">' + q.ctx + '</div><div class="quiz-opts">' + opts + '</div><div class="qfb" id="qfb"></div><button class="btn-g" id="nxtBtn" onclick="qi++;rQ()" style="margin-top:.9rem;display:none">' + nxt + '</button>';
+}
+
+function chk(i) {
+  if (ans) return;
+  ans = true;
+  var q    = QS[qi];
+  var opts = document.querySelectorAll('.qopt');
+  var fb   = document.getElementById('qfb');
+  opts.forEach(function(o) { o.disabled = true; });
+  if (i === q.ans) {
+    sc++;
+    opts[i].classList.add('ok');
+    fb.className    = 'qfb ok';
+    fb.textContent  = '✓ Doğru! ' + q.exp;
+  } else {
+    opts[i].classList.add('bad');
+    opts[q.ans].classList.add('ok');
+    fb.className    = 'qfb bad';
+    fb.textContent  = '✗ Yanlış. ' + q.exp;
+  }
+  document.getElementById('nxtBtn').style.display = 'inline-flex';
+}
+rQ();
+
+/* ── COOKIE ─────────────────────────────── */
+setTimeout(function() { document.getElementById('cookieBnr').classList.add('show'); }, 3000);
+</script>
+</body>
+</html>
